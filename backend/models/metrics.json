@@ -1,0 +1,110 @@
+{
+    "Naive Bayes": {
+        "accuracy": 0.9704035874439462,
+        "precision": 1.0,
+        "recall": 0.7785234899328859,
+        "f1_score": 0.8754716981132076,
+        "training_time_sec": 0.0059969425201416016,
+        "avg_inference_ms": 0.0017978685319156391,
+        "confusion_matrix": [
+            [
+                966,
+                0
+            ],
+            [
+                33,
+                116
+            ]
+        ]
+    },
+    "Logistic Regression": {
+        "accuracy": 0.9704035874439462,
+        "precision": 1.0,
+        "recall": 0.7785234899328859,
+        "f1_score": 0.8754716981132076,
+        "training_time_sec": 0.04257631301879883,
+        "avg_inference_ms": 0.00136123109826058,
+        "confusion_matrix": [
+            [
+                966,
+                0
+            ],
+            [
+                33,
+                116
+            ]
+        ]
+    },
+    "Support Vector Machine": {
+        "accuracy": 0.9802690582959641,
+        "precision": 0.9847328244274809,
+        "recall": 0.8657718120805369,
+        "f1_score": 0.9214285714285714,
+        "training_time_sec": 2.9142041206359863,
+        "avg_inference_ms": 0.1944869088485102,
+        "confusion_matrix": [
+            [
+                964,
+                2
+            ],
+            [
+                20,
+                129
+            ]
+        ]
+    },
+    "Random Forest": {
+        "accuracy": 0.9757847533632287,
+        "precision": 1.0,
+        "recall": 0.8187919463087249,
+        "f1_score": 0.9003690036900369,
+        "training_time_sec": 0.36699986457824707,
+        "avg_inference_ms": 0.08218940598013155,
+        "confusion_matrix": [
+            [
+                966,
+                0
+            ],
+            [
+                27,
+                122
+            ]
+        ]
+    },
+    "Gradient Boosting": {
+        "accuracy": 0.9605381165919282,
+        "precision": 0.972972972972973,
+        "recall": 0.7248322147651006,
+        "f1_score": 0.8307692307692308,
+        "training_time_sec": 1.727381944656372,
+        "avg_inference_ms": 0.003558103279147982,
+        "confusion_matrix": [
+            [
+                963,
+                3
+            ],
+            [
+                41,
+                108
+            ]
+        ]
+    },
+    "Ensemble (Voting)": {
+        "accuracy": 0.9802690582959641,
+        "precision": 1.0,
+        "recall": 0.8523489932885906,
+        "f1_score": 0.9202898550724637,
+        "training_time_sec": 5.7442426681518555,
+        "avg_inference_ms": 0.5497669425245892,
+        "confusion_matrix": [
+            [
+                966,
+                0
+            ],
+            [
+                22,
+                127
+            ]
+        ]
+    }
+}
